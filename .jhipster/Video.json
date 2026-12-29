@@ -1,0 +1,32 @@
+{
+    "fluentMethods": true,
+    "relationships": [
+        {
+            "relationshipName": "modele",
+            "otherEntityName": "modele",
+            "relationshipType": "many-to-one",
+            "otherEntityField": "name"
+        }
+    ],
+    "fields": [
+        {
+            "fieldName": "name",
+            "fieldType": "String"
+        },
+        {
+            "fieldName": "url",
+            "fieldType": "String"
+        },
+        {
+            "fieldName": "typeGen",
+            "fieldType": "TypeGen",
+            "fieldValues": "Longest,Random"
+        }
+    ],
+    "changelogDate": "20180118234054",
+    "dto": "no",
+    "service": "no",
+    "entityTableName": "video",
+    "jpaMetamodelFiltering": false,
+    "pagination": "no"
+}

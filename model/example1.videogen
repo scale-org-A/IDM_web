@@ -1,0 +1,5 @@
+VideoGen {
+	mandatory videoseq v1 "mp4lol/computer.mp4"
+	mandatory videoseq v21 "mp4lol/russian.mp4"
+	optional videoseq v3 "mp4lol/skyrim.mp4"
+}
